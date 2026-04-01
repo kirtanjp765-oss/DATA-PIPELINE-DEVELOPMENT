@@ -1,16 +1,16 @@
 # DATA-PIPELINE-DEVELOPMENT
 
-*COMPANY*: 
+*COMPANY*: Codtech IT Solutions Private Limited
 
-*NAME*:
+*NAME*: Kirtan Jitendra Patel
 
-*INTERN ID*:
+*INTERN ID*: CTIS5909
 
-*DOMAIN*:
+*DOMAIN*: Data Science
 
-*DURATION*:
+*DURATION*: 4 Weeks
 
-*MENTOR*:
+*MENTOR*: Neela Santhosh Kumar
 
 *DESCRIPTION*:
 
@@ -29,3 +29,4 @@ Throughout this task, best practices of data handling were emphasized. Proper ha
 Overall, this internship task provided hands-on experience in building a robust, end-to-end ETL pipeline using Python, Pandas, and Scikit-learn. It combined both theoretical concepts of data preprocessing and practical skills in implementing an automated pipeline. By completing this task, I gained a deeper understanding of data workflows, improved my Python programming skills, and learned to prepare data in a structured manner that is essential for real-world data science and machine learning applications. The task reinforced the importance of clean, reliable data as the foundation for any analytics or AI project and highlighted how automation can save time and reduce human error in handling large datasets
 
 *OUTPUT* :
+<img width="470" height="317" alt="Image" src="https://github.com/user-attachments/assets/86c61cf5-1d71-4991-bcde-a1ae0979aa93" />
